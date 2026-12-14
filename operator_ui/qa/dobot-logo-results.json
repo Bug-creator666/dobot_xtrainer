@@ -1,0 +1,39 @@
+{
+  "status": "passed",
+  "results": [
+    {
+      "viewport": 1440,
+      "src": "/assets/dobot-logo.png",
+      "width": 156,
+      "height": 45,
+      "naturalWidth": 246,
+      "naturalHeight": 45
+    },
+    {
+      "viewport": 1100,
+      "src": "/assets/dobot-logo.png",
+      "width": 156,
+      "height": 45,
+      "naturalWidth": 246,
+      "naturalHeight": 45
+    },
+    {
+      "viewport": 800,
+      "src": "/assets/dobot-logo.png",
+      "width": 34,
+      "height": 45,
+      "naturalWidth": 246,
+      "naturalHeight": 45
+    },
+    {
+      "viewport": 390,
+      "src": "/assets/dobot-logo.png",
+      "width": 34,
+      "height": 45,
+      "naturalWidth": 246,
+      "naturalHeight": 45
+    }
+  ],
+  "homeLink": "passed",
+  "errors": []
+}

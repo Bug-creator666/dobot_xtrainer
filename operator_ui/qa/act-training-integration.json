@@ -1,0 +1,29 @@
+{
+  "task": {
+    "id": "1209045d78164be3beaa3f12cd3c9c99",
+    "kind": "training",
+    "state": "done",
+    "resources": [
+      "gpu"
+    ],
+    "started": 1796658703.590833,
+    "ended": 1796658712.8856702,
+    "returncode": 0,
+    "result": null,
+    "telemetry": {
+      "step": 1
+    },
+    "progress": 100,
+    "curve": [
+      {
+        "step": 1.0,
+        "loss": 74.896
+      }
+    ],
+    "directory": "/home/dobot/.codex/xtrainer_integration_20261207/runtime/1209045d78164be3beaa3f12cd3c9c99",
+    "remote": false,
+    "target_steps": 1
+  },
+  "checkpoint_exists": true,
+  "hardware_tasks_started": false
+}

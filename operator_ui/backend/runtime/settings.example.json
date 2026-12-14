@@ -1,0 +1,8 @@
+{
+  "hardware_python": "/home/user/miniconda3/envs/dobot_xtrainer/bin/python",
+  "training_python": "/home/user/miniconda3/envs/lerobot/bin/python",
+  "collection_root": "/home/user/datasets/demo/collect_data",
+  "dataset_root": "/home/user/datasets/demo_lerobot",
+  "checkpoint": "/home/user/models/act/pretrained_model",
+  "state_center": "/home/user/datasets/demo_lerobot/doc/state_center.json"
+}

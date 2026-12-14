@@ -1,0 +1,17 @@
+/ckpt/
+/outputs/
+/scripts/logs/
+/dobot_config/dobot_settings.ini
+/dobot_config/dobot_settings_*.ini
+.idea/
+.vscode/
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.log
+*.swp
+*.swo
+.env
+.env.local
+.DS_Store

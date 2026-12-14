@@ -1,0 +1,118 @@
+{
+  "checks": [
+    {
+      "name": "全部参考图与流程图加载",
+      "result": "passed"
+    },
+    {
+      "name": "采集准备按钮顺序及识别前置状态",
+      "result": "passed"
+    },
+    {
+      "name": "主手调试左右按键、关闭及保持识别状态",
+      "result": "passed"
+    },
+    {
+      "name": "主手标定姿态确认、读取与保存",
+      "result": "passed"
+    },
+    {
+      "name": "采集连接、开始、暂停、继续和保存",
+      "result": "passed"
+    },
+    {
+      "name": "每条轨迹删除图标、取消与键盘关闭",
+      "result": "passed"
+    },
+    {
+      "name": "确认删除新采集轨迹并同步统计",
+      "result": "passed"
+    },
+    {
+      "name": "删除示例轨迹后搜索、统计与导出一致",
+      "result": "passed"
+    },
+    {
+      "name": "轨迹搜索空状态及详情关闭",
+      "result": "passed"
+    },
+    {
+      "name": "相机放大",
+      "result": "passed"
+    },
+    {
+      "name": "多任务提示词与转换完成到训练",
+      "result": "passed"
+    },
+    {
+      "name": "本地默认、模型切换和高级参数",
+      "result": "passed"
+    },
+    {
+      "name": "远程连接测试与训练启停",
+      "result": "passed"
+    },
+    {
+      "name": "推理前检查、只读预览、确认、暂停和停止",
+      "result": "passed"
+    },
+    {
+      "name": "日志折叠和清空",
+      "result": "passed"
+    },
+    {
+      "name": "1100px 数据采集 页面无水平溢出",
+      "result": "passed"
+    },
+    {
+      "name": "1100px 数据转换 页面无水平溢出",
+      "result": "passed"
+    },
+    {
+      "name": "1100px 模型训练 页面无水平溢出",
+      "result": "passed"
+    },
+    {
+      "name": "1100px 模型推理 页面无水平溢出",
+      "result": "passed"
+    },
+    {
+      "name": "800px 数据采集 页面无水平溢出",
+      "result": "passed"
+    },
+    {
+      "name": "800px 数据转换 页面无水平溢出",
+      "result": "passed"
+    },
+    {
+      "name": "800px 模型训练 页面无水平溢出",
+      "result": "passed"
+    },
+    {
+      "name": "800px 模型推理 页面无水平溢出",
+      "result": "passed"
+    },
+    {
+      "name": "390px 数据采集 页面无水平溢出",
+      "result": "passed"
+    },
+    {
+      "name": "390px 数据转换 页面无水平溢出",
+      "result": "passed"
+    },
+    {
+      "name": "390px 模型训练 页面无水平溢出",
+      "result": "passed"
+    },
+    {
+      "name": "390px 模型推理 页面无水平溢出",
+      "result": "passed"
+    }
+  ],
+  "errors": [],
+  "viewport": {
+    "width": 1440,
+    "height": 1080
+  },
+  "status": "passed"
+}

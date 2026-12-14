@@ -1,0 +1,37 @@
+{
+  "checks": [
+    {
+      "name": "数据采集",
+      "src": "/assets/workflow-xtrainer-v2.png",
+      "width": 2172,
+      "height": 724
+    },
+    {
+      "name": "数据转换",
+      "src": "/assets/workflow-xtrainer-v2.png",
+      "width": 2172,
+      "height": 724
+    },
+    {
+      "name": "模型训练",
+      "src": "/assets/workflow-xtrainer-v2.png",
+      "width": 2172,
+      "height": 724
+    },
+    {
+      "name": "模型推理",
+      "src": "/assets/workflow-xtrainer-v2.png",
+      "width": 2172,
+      "height": 724
+    }
+  ],
+  "errors": [],
+  "viewports": [
+    1440,
+    1920,
+    1100,
+    800,
+    390
+  ],
+  "status": "passed"
+}

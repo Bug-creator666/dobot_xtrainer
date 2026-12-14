@@ -1,0 +1,43 @@
+{
+  "task": {
+    "id": "35f2e0ff8489487bb95d7f00af667954",
+    "kind": "training",
+    "state": "done",
+    "resources": [
+      "gpu"
+    ],
+    "started": 1796659478.8646996,
+    "ended": 1796659486.1857615,
+    "returncode": 0,
+    "result": null,
+    "telemetry": {
+      "step": 1
+    },
+    "progress": 100,
+    "curve": [
+      {
+        "step": 1.0,
+        "loss": 74.896
+      }
+    ],
+    "directory": "/home/dobot/.codex/xtrainer_integration_20261207/runtime/35f2e0ff8489487bb95d7f00af667954",
+    "remote": false,
+    "config": {
+      "policy": "ACT",
+      "mode": "local",
+      "dataset": "/home/dobot/.codex/xtrainer_integration_20261207/converted",
+      "output": "/home/dobot/.codex/xtrainer_integration_20261207/act-lifecycle-check",
+      "job": "integration_lifecycle",
+      "params": {
+        "batch": 1,
+        "steps": 1,
+        "workers": 0,
+        "chunk": 2,
+        "save": 1,
+        "log": 1
+      }
+    },
+    "target_steps": 1
+  },
+  "hardware_tasks_started": false
+}

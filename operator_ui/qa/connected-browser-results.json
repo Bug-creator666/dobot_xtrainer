@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "checks": [
+    "actual episode details and first frames",
+    "fixture moved to system recycle bin without confirmation",
+    "conversion executes real script, completes and opens training dataset",
+    "local Pi05 training and SSH configuration",
+    "reserved Pi05 inference interface and ACT check gate",
+    "all four modules at four widths"
+  ],
+  "errors": []
+}

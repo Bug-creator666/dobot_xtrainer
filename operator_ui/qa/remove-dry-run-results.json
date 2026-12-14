@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "metrics": 3,
+  "removed": "read-only option, mode card and confirmation mode row",
+  "preserved": "initial pose preview, preflight gate, start/stop simulation",
+  "widths": [
+    1440,
+    1100,
+    800,
+    390
+  ],
+  "errors": []
+}
